@@ -1,2 +1,3 @@
 # Daftar HWID yang diizinkan menjalankan Auto_Acc (1 HWID per baris)
 # Format: <HWID> # <Label opsional>
+511abd6f6457611634570d6859419ff7 # PC Utama
