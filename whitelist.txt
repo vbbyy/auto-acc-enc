@@ -1,0 +1,2 @@
+# Daftar HWID yang diizinkan menjalankan Auto_Acc (1 HWID per baris)
+# Format: <HWID> # <Label opsional>
